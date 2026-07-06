@@ -11,7 +11,9 @@
     "migrate": "node db/migrate.js",
     "inspect": "node inspectSymbolMaster.js stock",
     "inspect:commodity": "node inspectSymbolMaster.js commodity",
-    "inspect:currency": "node inspectSymbolMaster.js currency"
+    "inspect:currency": "node inspectSymbolMaster.js currency",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
   },
   "keywords": [],
   "author": "",
@@ -24,5 +26,8 @@
     "jsonwebtoken": "9.0.2",
     "otplib": "12.0.1",
     "pg": "8.12.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.107.0"
   }
 }
